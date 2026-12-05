@@ -1,0 +1,2 @@
+-keep class com.xcluice.custosis.widget.** { *; }
+-keep class com.xcluice.custosis.service.** { *; }

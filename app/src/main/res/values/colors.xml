@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_obsidian">#0B0B0D</color>
+    <color name="bg_surface">#141418</color>
+    <color name="bg_surface_elevated">#1C1C22</color>
+    <color name="bg_pill">#25252D</color>
+    <color name="border_subtle">#2A2A34</color>
+    <color name="text_primary">#F5F5F7</color>
+    <color name="text_secondary">#A1A1AA</color>
+    <color name="text_muted">#71717A</color>
+    <color name="accent_champagne">#D4B483</color>
+    <color name="accent_champagne_dim">#33D4B483</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
